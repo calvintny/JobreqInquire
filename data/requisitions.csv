@@ -1,0 +1,29 @@
+req_id,title,department,recruiter,opened_on,status,stage,sla_days
+REQ-001,Store Associate,Store Operations,Rina,2026-12-06,open,sourcing,30
+REQ-002,Accounts Payable Clerk,Finance,Sari,2026-10-23,filled,hired,45
+REQ-003,Store Manager,Store Operations,Dewi,2026-11-01,open,interview,45
+REQ-004,Inventory Analyst,Supply Chain,Andi,2026-11-23,open,screening,45
+REQ-005,Warehouse Supervisor,Supply Chain,Andi,2026-10-21,open,interview,45
+REQ-006,HRIS Analyst,Human Resources,Dewi,2026-12-03,open,sourcing,45
+REQ-007,Demand Planner,Supply Chain,Andi,2026-11-04,open,screening,45
+REQ-008,Store Associate,Store Operations,Rina,2026-11-28,open,screening,30
+REQ-009,Store Manager,Store Operations,Dewi,2026-10-03,cancelled,closed,45
+REQ-010,Software Engineer,IT,Budi,2026-11-09,open,interview,60
+REQ-011,Cashier,Store Operations,Sari,2026-11-15,open,offer,30
+REQ-012,Talent Acquisition Partner,Human Resources,Dewi,2026-11-20,open,screening,45
+REQ-013,Visual Merchandiser,Marketing,Budi,2026-11-05,open,screening,45
+REQ-014,Delivery Driver,Supply Chain,Rina,2026-12-09,open,sourcing,30
+REQ-015,Financial Analyst,Finance,Sari,2026-11-14,open,interview,45
+REQ-016,Senior Data Engineer,IT,Budi,2026-10-18,open,sourcing,60
+REQ-017,Customer Service Agent,Customer Service,Rina,2026-12-01,open,interview,30
+REQ-018,Marketing Coordinator,Marketing,Budi,2026-11-26,open,sourcing,45
+REQ-019,Customer Service Agent,Customer Service,Sari,2026-11-08,open,screening,30
+REQ-020,HR Generalist,Human Resources,Dewi,2026-10-26,filled,hired,45
+REQ-021,Loss Prevention Officer,Store Operations,Andi,2026-11-17,open,screening,45
+REQ-022,Payroll Specialist,Human Resources,Dewi,2026-10-28,open,interview,45
+REQ-023,IT Support Technician,IT,Budi,2026-11-12,open,offer,45
+REQ-024,Store Associate,Store Operations,Rina,2026-11-21,filled,hired,30
+REQ-025,Finance Business Partner,Finance,Dewi,2026-10-31,on_hold,interview,45
+REQ-026,Category Manager,Marketing,Sari,2026-11-02,open,interview,60
+REQ-027,Warehouse Associate,Supply Chain,Andi,2026-12-04,open,sourcing,30
+REQ-028,Customer Service Team Lead,Customer Service,Rina,2026-12-10,open,screening,45
