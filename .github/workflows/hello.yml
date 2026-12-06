@@ -1,0 +1,10 @@
+name: hello
+on: [push]
+
+jobs:
+  say-hi:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Running on $(uname -a)"
+      - run: ls -la          # empty! the code isn't checked out yet
+      - run: docker --version
