@@ -11,3 +11,12 @@ wheels/
 
 
 .env
+
+# Generated database (rebuilt from the CSV by scripts/seed_db.py)
+*.db
+
+# Test cache
+.pytest_cache/
+
+# Personal AI-tool settings
+.claude/settings.local.json
